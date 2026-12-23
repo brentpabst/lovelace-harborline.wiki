@@ -34,7 +34,7 @@ This guide follows the per-card reference format of [Mushroom](https://github.co
 
 ### Weather
 
-- [Harborline Weather](weather) — Current conditions and local-station readings in one card, with independently configured outlook, attributes and rain indicator.
+- [Harborline Weather](weather) — Current conditions and local-station readings in one card, with independently configured outlook, attributes and contextual rain status.
 - [Harborline Weather Details](weather-details) — Wind/compass or sky and solar trend, selected by presentation.
 - [Harborline Weather Forecast](weather-forecast) — Dedicated hourly or daily forecast from an HA weather provider.
 - [Harborline Weather Rain & Lightning](weather-rain) — Local rainfall, rain rate and lightning observations.
@@ -47,7 +47,7 @@ This guide follows the per-card reference format of [Mushroom](https://github.co
 
 ### Appliances
 
-- [Harborline Appliances](appliances) — One reusable card for washers, dryers and dishwashers, with progress and detail/history views.
+- [Harborline Appliances](appliances) — One reusable card for washers, dryers, dishwashers and robot vacuums, with supported progress, telemetry and detail/history views.
 
 ## More help
 
