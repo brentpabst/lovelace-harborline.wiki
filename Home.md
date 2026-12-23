@@ -20,49 +20,34 @@ This guide follows the per-card reference format of [Mushroom](https://github.co
 
 ### Layout and Home
 
-- [Harborline Card](card) — A reusable surface for a native or installed third-party Lovelace card.
-- [Page heading](page-heading) — Reusable view heading with optional clock, greeting, and native status/action slots.
-- [Calendar](ui-home-calendar) — Coming-up calendar summary with grouped event dates and a larger agenda drawer.
-- [Assist](ui-home-assist) — Compact launcher for Home Assistant's native voice Assist.
-- [Climate zones](ui-home-desktop-climate) — Multi-zone thermostat readings, setpoints and HVAC modes.
+- [Harborline Card](card) — A reusable standard, accent, or pill surface for native and supported installed cards.
+- [Harborline Header](header) — Reusable view heading with optional clock, greeting, and native status/action slots.
+- [Harborline Climate](climate) — Multi-zone thermostat readings, setpoints and HVAC modes.
 
 ### Security
 
-- [Security summary](ui-home-security) — Compact or full summary of configured alarm, doors, windows and locks.
-- [Alarm panel](ui-security-alarm-panel) — Dedicated status panel for a configured alarm and supported native keypad.
-- [Entry points](ui-security-entry-points) — Grouped exterior entry states with attention filtering and guarded actions.
-- [Security activity](security-timeline) — Read-only, filtered Recorder timeline with event detail drawer.
-- [Security cameras](security-cameras) — Multi-camera selector with optional automatic motion/detection priority.
+- [Harborline Security Summary](security-summary) — Compact or full summary of configured alarm, doors, windows and locks.
+- [Harborline Security Alarm](security-alarm) — Dedicated status panel for a configured alarm and supported native keypad.
+- [Harborline Security Entry Points](security-entry) — Grouped exterior entry states with attention filtering and guarded actions.
+- [Harborline Security Timeline](security-timeline) — Read-only, filtered Recorder timeline with event detail drawer.
+- [Harborline Security Cameras](security-cameras) — Multi-camera selector with optional automatic motion/detection priority.
 
 ### Weather
 
-- [Current Weather](ui-home-weather) — Current conditions, brief outlook and optional local-station readings with compact mode.
-- [Station conditions](ui-station-local) — Current weather with detailed station readings, including humidity and pressure.
-- [Weather trend](weather-trend) — Wind/compass or sky and solar trend, selected by presentation.
-- [Station forecast](ui-station-forecast) — Dedicated hourly or daily forecast from an HA weather provider.
-- [Rain and lightning](ui-station-rain) — Local rainfall, rain rate and lightning observations.
-- [Station history](ui-station-history) — Station metric history and chart interaction.
-- [Station camera](ui-station-camera) — Single camera preview for a configured HA camera.
-- [Weather alerts](ui-home-weather-alert-banner) — Conditional banner for a configured alert feed and/or local lightning observations.
+- [Harborline Weather](weather) — Current conditions and local-station readings in one card, with independently configured outlook, attributes and rain indicator.
+- [Harborline Weather Details](weather-details) — Wind/compass or sky and solar trend, selected by presentation.
+- [Harborline Weather Forecast](weather-forecast) — Dedicated hourly or daily forecast from an HA weather provider.
+- [Harborline Weather Rain & Lightning](weather-rain) — Local rainfall, rain rate and lightning observations.
+- [Harborline Weather History](weather-history) — Station metric history and chart interaction.
+- [Harborline Weather Alerts](weather-alerts) — Conditional banner for a configured alert feed and/or local lightning observations.
 
 ### Sports
 
-- [Team tracker](ui-home-team-tracker) — Compact Team Tracker game-state pill with game details.
-- [Team scoreboard](ui-home-team-scoreboard) — Full-size game scoreboard with optional game details drawer.
+- [Harborline Team Scoreboard](team-scoreboard) — Responsive Team Tracker scoreboard with card, pill or auto presentation and game details.
 
 ### Appliances
 
-- [Appliance cycle](appliance-cycle-card) — One reusable card for washers, dryers and dishwashers, with progress and detail/history views.
-
-### Compatibility
-
-- [Legacy live heading](ui-live-heading) — Older Home heading with clock and greeting.
-- [Legacy section title](ui-home-section-title) — Older section-title component.
-- [Legacy station heading](ui-station-heading) — Older Weather title and optional station health readout.
-- [Legacy security navigation](ui-security-navigation) — Older Security heading and nested activity launcher.
-- [Legacy page presentation](page) — Compatibility wrapper for older Home, Security, Weather, Appliances and Section headings.
-- [Weather presentation](weather-feature) — Suite wrapper selecting Glimpse or Local weather.
-- [Team presentation](hockey-feature) — Suite wrapper selecting compact Pill or full Card.
+- [Harborline Appliances](appliances) — One reusable card for washers, dryers and dishwashers, with progress and detail/history views.
 
 ## More help
 
