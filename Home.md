@@ -36,10 +36,10 @@ This guide follows the per-card reference format of [Mushroom](https://github.co
 
 - [Harborline Weather](weather) — Current conditions and local-station readings in one card, with independently configured outlook, attributes and contextual rain status.
 - [Harborline Weather Details](weather-details) — Wind/compass or sky and solar trend, selected by presentation.
-- [Harborline Air Quality](air-quality) — Outdoor US AQI and optional pollutant concentration readings.
+- [Harborline Air Quality](air-quality) — Compact outdoor US AQI gauge and optional pollutant concentration readings.
 - [Harborline Weather Forecast](weather-forecast) — Dedicated hourly or daily forecast from an HA weather provider.
 - [Harborline Weather Rain & Lightning](weather-rain) — Local rainfall, rain rate and lightning observations.
-- [Harborline Moon](moon) — Compact lunar phase and approximate illumination, calculated locally.
+- [Harborline Moon](moon) — Compact lunar phase, illumination and approximate local horizon with astronomy details.
 - [Harborline Weather History](weather-history) — Station metric history and chart interaction.
 - [Harborline Weather Alerts](weather-alerts) — Conditional banner for a configured alert feed and/or local lightning observations.
 
