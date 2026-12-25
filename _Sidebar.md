@@ -18,8 +18,10 @@
 
 - [Harborline Weather](weather)
 - [Harborline Weather Details](weather-details)
+- [Harborline Air Quality](air-quality)
 - [Harborline Weather Forecast](weather-forecast)
 - [Harborline Weather Rain & Lightning](weather-rain)
+- [Harborline Moon](moon)
 - [Harborline Weather History](weather-history)
 - [Harborline Weather Alerts](weather-alerts)
 
